@@ -12,6 +12,6 @@ Este es un archivador que comprende todo mi progreso en Java. Este archivador es
 
 ***4. Actividades > Avanzadas** -> Programas Avanzados y circulares*
 
-***5. Actividades > Profesional**-> Modificaciones de librerías a unas más "estándar" + Control de Errores*
+Este Archivador es un cumulo de practicas inconexas, es mas bien un avistamiento poco crítico. No me detendere a documentar archivo por archivo. El único proposito de mi repositorio es poner practica todo en cada ejercicio.
 
-No me detendré a Documentar cada Código individualmente. Asique solo expondré los programas mas grandes y complejos 
+NOTAS IMPORTANTES: Este Repositorio no posee mi formación final de objetos, cuyo aprendizaje plasmare en otros proyectos.
